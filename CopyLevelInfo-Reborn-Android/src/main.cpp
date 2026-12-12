@@ -26,7 +26,7 @@ class $modify(CopyLevelInfoLayer, LevelInfoLayer) {
             ? std::string("Unknown")
             : level->m_creatorName;
 
-        auto levelID = std::to_string(level->m_levelID.value);
+        auto levelID = std::to_string(level->m_levelID.value());
 
         m_fields->levelInfo =
             "Level Name: " + levelName +
