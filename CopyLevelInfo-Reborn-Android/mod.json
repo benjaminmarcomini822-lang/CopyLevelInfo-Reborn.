@@ -1,0 +1,12 @@
+{
+    "geode": "v6.0.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "benjax.copy-level-info-reborn",
+    "name": "Copy Level Info Reborn",
+    "version": "v1.0.0",
+    "developer": "benjax",
+    "description": "Copies the name, ID, and creator of the currently opened online level.",
+    "tags": ["utility", "enhancement"]
+}
